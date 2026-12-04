@@ -1,0 +1,40 @@
+{
+  "harpoon_fire": {
+    "subtitle": "subtitles.gravitytether.harpoon_fire",
+    "sounds": [
+      {
+        "name": "minecraft:item.crossbow.shoot",
+        "type": "event",
+        "pitch": 1.2
+      }
+    ]
+  },
+  "harpoon_hit": {
+    "subtitle": "subtitles.gravitytether.harpoon_hit",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.hit",
+        "type": "event"
+      }
+    ]
+  },
+  "tether_link": {
+    "subtitle": "subtitles.gravitytether.tether_link",
+    "sounds": [
+      {
+        "name": "minecraft:block.respawn_anchor.charge",
+        "type": "event",
+        "pitch": 1.4
+      }
+    ]
+  },
+  "well_activate": {
+    "subtitle": "subtitles.gravitytether.well_activate",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.activate",
+        "type": "event"
+      }
+    ]
+  }
+}

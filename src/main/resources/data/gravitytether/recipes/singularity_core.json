@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CNC",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "item": "gravitytether:gravity_core"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "result": {
+    "item": "gravitytether:singularity_core"
+  }
+}

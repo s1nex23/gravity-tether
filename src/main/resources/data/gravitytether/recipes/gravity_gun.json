@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IIC", "IRI", " S "],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "C": {"item": "gravitytether:singularity_core"},
+    "R": {"item": "minecraft:redstone"},
+    "S": {"item": "minecraft:stick"}
+  },
+  "result": {"item": "gravitytether:gravity_gun"}
+}

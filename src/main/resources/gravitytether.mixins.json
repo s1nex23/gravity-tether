@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.gravitytether.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["PlayerGravityMixin", "GravityStepMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

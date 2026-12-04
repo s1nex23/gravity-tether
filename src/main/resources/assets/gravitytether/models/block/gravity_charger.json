@@ -1,0 +1,846 @@
+{
+  "textures": {
+    "charger": "gravitytether:block/gravity_charger",
+    "core": "gravitytether:item/gravity_core",
+    "particle": "#charger"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        3,
+        15
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            13,
+            15,
+            16
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            1,
+            13,
+            15,
+            16
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            1,
+            13,
+            15,
+            16
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            1,
+            13,
+            15,
+            16
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            15
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "top_panel",
+      "from": [
+        2,
+        3,
+        2
+      ],
+      "to": [
+        14,
+        4,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            12,
+            14,
+            13
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            2,
+            12,
+            14,
+            13
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            2,
+            12,
+            14,
+            13
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            2,
+            12,
+            14,
+            13
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "tool_cradle",
+      "from": [
+        5,
+        4,
+        6
+      ],
+      "to": [
+        11,
+        6,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            10,
+            11,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            5,
+            10,
+            11,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            6,
+            10,
+            10,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            6,
+            10,
+            10,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            5,
+            6,
+            11,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            5,
+            6,
+            11,
+            10
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "left_post",
+      "from": [
+        3,
+        4,
+        7
+      ],
+      "to": [
+        5,
+        12,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            4,
+            5,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            3,
+            4,
+            5,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            7,
+            4,
+            9,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            7,
+            4,
+            9,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            3,
+            7,
+            5,
+            9
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            3,
+            7,
+            5,
+            9
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "right_post",
+      "from": [
+        11,
+        4,
+        7
+      ],
+      "to": [
+        13,
+        12,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            4,
+            13,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            11,
+            4,
+            13,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            7,
+            4,
+            9,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            7,
+            4,
+            9,
+            12
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            11,
+            7,
+            13,
+            9
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            11,
+            7,
+            13,
+            9
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "left_upper_grip",
+      "from": [
+        4,
+        12,
+        7
+      ],
+      "to": [
+        7,
+        13,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            3,
+            7,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            4,
+            3,
+            7,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            4,
+            7,
+            7,
+            9
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            4,
+            7,
+            7,
+            9
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "right_upper_grip",
+      "from": [
+        9,
+        12,
+        7
+      ],
+      "to": [
+        12,
+        13,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            3,
+            12,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            9,
+            3,
+            12,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            9,
+            7,
+            12,
+            9
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            9,
+            7,
+            12,
+            9
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "left_contact",
+      "from": [
+        5,
+        6,
+        6
+      ],
+      "to": [
+        6,
+        7,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            9,
+            6,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            5,
+            9,
+            6,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            6,
+            9,
+            7,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            6,
+            9,
+            7,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            5,
+            6,
+            6,
+            7
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            5,
+            6,
+            6,
+            7
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "right_contact",
+      "from": [
+        10,
+        6,
+        6
+      ],
+      "to": [
+        11,
+        7,
+        7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            9,
+            11,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            10,
+            9,
+            11,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            6,
+            9,
+            7,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            6,
+            9,
+            7,
+            10
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            10,
+            6,
+            11,
+            7
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            10,
+            6,
+            11,
+            7
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "front_bracket",
+      "from": [
+        6,
+        5,
+        5
+      ],
+      "to": [
+        10,
+        6,
+        6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            5,
+            10,
+            6,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            5,
+            10,
+            6,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            6,
+            5,
+            10,
+            6
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            6,
+            5,
+            10,
+            6
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "rear_bracket",
+      "from": [
+        6,
+        5,
+        10
+      ],
+      "to": [
+        10,
+        6,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "south": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "west": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "east": {
+          "uv": [
+            10,
+            10,
+            11,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "up": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        },
+        "down": {
+          "uv": [
+            6,
+            10,
+            10,
+            11
+          ],
+          "texture": "#charger"
+        }
+      }
+    },
+    {
+      "name": "crystal",
+      "from": [
+        6,
+        7,
+        6
+      ],
+      "to": [
+        10,
+        12,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            4,
+            10,
+            9
+          ],
+          "texture": "#core"
+        },
+        "south": {
+          "uv": [
+            6,
+            4,
+            10,
+            9
+          ],
+          "texture": "#core"
+        },
+        "west": {
+          "uv": [
+            6,
+            4,
+            10,
+            9
+          ],
+          "texture": "#core"
+        },
+        "east": {
+          "uv": [
+            6,
+            4,
+            10,
+            9
+          ],
+          "texture": "#core"
+        },
+        "up": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#core"
+        },
+        "down": {
+          "uv": [
+            6,
+            6,
+            10,
+            10
+          ],
+          "texture": "#core"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          9.5,
+          8
+        ],
+        "axis": "y",
+        "angle": 45
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "item": "gravitytether:gravity_chestplate"
+    },
+    "title": {
+      "translate": "advancement.gravitytether.gravity_armor"
+    },
+    "description": {
+      "translate": "advancement.gravitytether.gravity_armor.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "collect": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gravitytether:gravity_helmet"
+            ]
+          },
+          {
+            "items": [
+              "gravitytether:gravity_chestplate"
+            ]
+          },
+          {
+            "items": [
+              "gravitytether:gravity_leggings"
+            ]
+          },
+          {
+            "items": [
+              "gravitytether:repulsor_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gravitytether:root"
+}

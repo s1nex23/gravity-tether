@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NPN",
+    "NCN"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:netherite_helmet"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "gravitytether:singularity_core"
+    }
+  },
+  "result": {
+    "item": "gravitytether:gravity_helmet"
+  }
+}

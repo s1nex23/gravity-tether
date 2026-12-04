@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NCN",
+    "NPN",
+    "N N"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:netherite_leggings"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "gravitytether:singularity_core"
+    }
+  },
+  "result": {
+    "item": "gravitytether:gravity_leggings"
+  }
+}

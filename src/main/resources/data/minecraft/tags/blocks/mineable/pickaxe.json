@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "gravitytether:gravity_well",
+    "gravitytether:gravity_charger"
+  ]
+}

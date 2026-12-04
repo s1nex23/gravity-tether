@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NSN",
+    " G ",
+    " G "
+  ],
+  "key": {
+    "S": {
+      "item": "gravitytether:singularity_core"
+    },
+    "G": {
+      "item": "gravitytether:gravity_core"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "gravitytether:gravity_pickaxe"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AII",
+    " CG",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "gravitytether:tether_anchor"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "gravitytether:gravity_core"
+    },
+    "G": {
+      "item": "minecraft:copper_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "gravitytether:gravity_harpoon"
+  }
+}

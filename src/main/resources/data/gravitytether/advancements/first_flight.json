@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "gravitytether:gravity_harpoon"
+    },
+    "title": {
+      "translate": "advancement.gravitytether.first_flight"
+    },
+    "description": {
+      "translate": "advancement.gravitytether.first_flight.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "launch": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "gravitytether:root"
+}

@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "gravitytether",
+	"version": "${version}",
+	"name": "Gravity Tether",
+	"description": "A physics sandbox with gravity harpoons, energy tethers, and gravity wells.",
+	"authors": ["s1nex23"],
+	"license": "MIT",
+	"icon": "assets/gravitytether/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.gravitytether.GravityTether"
+		],
+		"client": [
+			"com.gravitytether.client.GravityTetherClient"
+		],
+		"jade": ["com.gravitytether.compat.GravityTetherJadePlugin"],
+		"fabric-datagen": [
+			"com.gravitytether.client.GravityTetherDataGenerator"
+		]
+	},
+	"mixins": ["gravitytether.mixins.json", {"config": "gravitytether.client.mixins.json", "environment": "client"}],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

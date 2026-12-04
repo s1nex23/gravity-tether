@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NPN",
+    "NCN",
+    "NNN"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:netherite_chestplate"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "C": {
+      "item": "gravitytether:singularity_core"
+    }
+  },
+  "result": {
+    "item": "gravitytether:gravity_chestplate"
+  }
+}

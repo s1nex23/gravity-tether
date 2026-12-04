@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "gravitytether:block/gravity_charger"
+    }
+  }
+}

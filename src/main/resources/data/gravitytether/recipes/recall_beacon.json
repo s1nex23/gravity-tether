@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" E ", "ACA", " I "],
+  "key": {
+    "E": {"item": "minecraft:ender_pearl"},
+    "A": {"item": "minecraft:amethyst_shard"},
+    "C": {"item": "gravitytether:gravity_core"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"item": "gravitytether:recall_beacon"}
+}

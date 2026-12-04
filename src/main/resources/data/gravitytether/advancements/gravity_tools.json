@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "gravitytether:gravity_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.gravitytether.gravity_tools"
+    },
+    "description": {
+      "translate": "advancement.gravitytether.gravity_tools.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "collect": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gravitytether:gravity_sword"
+            ]
+          },
+          {
+            "items": [
+              "gravitytether:gravity_pickaxe"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gravitytether:root"
+}

@@ -1,0 +1,5 @@
+{
+  "multipart": [
+    { "apply": { "model": "gravitytether:block/gravity_well" } }
+  ]
+}
